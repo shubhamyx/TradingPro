@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TradingPro.Api/TradingPro.Api.csproj" />
+    <Project Path="src/TradingPro.Application/TradingPro.Application.csproj" />
+    <Project Path="src/TradingPro.Domain/TradingPro.Domain.csproj" />
+    <Project Path="src/TradingPro.Infrastructure/TradingPro.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TradingPro.UnitTests/TradingPro.UnitTests.csproj" />
+  </Folder>
+</Solution>
