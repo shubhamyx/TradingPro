@@ -3,5 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+    plugins: [react()],
+    server: { proxy: { '/health': 'http://localhost:5080', '/api': 'http://localhost:5080' } },
+
 })
