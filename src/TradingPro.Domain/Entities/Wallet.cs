@@ -8,7 +8,7 @@ namespace TradingPro.Domain.Entities
     public class Wallet
     {
         public Guid Id { get; private set; }
-        public Guid userId { get; private set; }
+        public Guid UserId { get; private set; }
         public decimal Balance { get; private set; }
         public string Currency { get; private set; } = "INR";
 
@@ -28,7 +28,7 @@ namespace TradingPro.Domain.Entities
             return new Wallet
             {
                 Id = Guid.NewGuid(),
-                userId = userId,
+                UserId = userId,
                 Balance = openingBalance,
                 Currency = "INR"
             };

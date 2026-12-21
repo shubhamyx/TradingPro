@@ -13,3 +13,4 @@ public record CreateUserResult(bool Succeeded, Guid UserId, IReadOnlyList<string
     public static CreateUserResult Success(Guid userId) => new(true, userId, []);
     public static CreateUserResult Failure(IEnumerable<string> errors) => new(false, Guid.Empty, errors.ToList());
 }
+public record AuthResult(UserInfo User, AuthTokens Tokens);
