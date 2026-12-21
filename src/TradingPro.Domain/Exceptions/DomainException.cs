@@ -8,6 +8,7 @@ namespace TradingPro.Domain.Exceptions
     {
         public DomainException(string message) : base(message)
         {
+
         }
     }
 }

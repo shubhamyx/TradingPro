@@ -1,4 +1,4 @@
-﻿using TradingPro.Domain.Entites;
+﻿using TradingPro.Domain.Entities;
 using TradingPro.Domain.Exceptions;
 
 namespace TradingPro.UnitTests.Domains;

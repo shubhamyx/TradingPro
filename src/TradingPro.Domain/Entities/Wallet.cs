@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using TradingPro.Domain.Exceptions;
 
-namespace TradingPro.Domain.Entites
+namespace TradingPro.Domain.Entities
 {
     public class Wallet
     {
