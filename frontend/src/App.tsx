@@ -1,20 +1,24 @@
-import { useState, useEffect } from 'react'
-function App() {
-    const [status, setStatus] = useState<string>('checking....')
+import { Navigate, Route, Routes } from 'react-router';
+import { ProtectedRoute } from './auth/ProtectedRoute';
+import { DashboardPage } from './pages/DashboardPage';
+import { LoginPage } from './pages/LoginPage';
+import { RegisterPage } from './pages/RegisterPage';
 
-    useEffect(() => {
-        fetch('/health')
-            .then(res => res.text())
-            .then(text => setStatus(text))
-            .catch(() => setStatus('Api unreachable'))
-    }, [])
-
+export default function App() {
     return (
-        <main style = {{ padding: 24, fontFamily: 'sans-serif' }} >
-          <h1>TradinPro</h1>
-          <p>API status:{ status}</p>
-    </main>
-  )
+        <Routes>
+            <Route path="/login" element={<LoginPage />} />
+            <Route path="/register" element={<RegisterPage />} />
+            <Route
+                path="/"
+                element={
+                    <ProtectedRoute>
+                        <DashboardPage />
+                    </ProtectedRoute>
+                }
+            />
+            {/* Any unknown URL -> home (which redirects to /login if needed) */}
+            <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+    );
 }
-
-export default App
