@@ -49,6 +49,8 @@ namespace TradingPro.Domain.Entities
                 throw new DomainException("Insufficient funds.");
             Balance -= amount;
         }
+
+
     }
 
 }
