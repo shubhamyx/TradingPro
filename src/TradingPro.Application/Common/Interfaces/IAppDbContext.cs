@@ -9,7 +9,8 @@ public interface IAppDbContext
 {
     DbSet<Wallet> Wallets { get; }
 
-   
+    DbSet<Instrument> Instruments { get; }
+
     DatabaseFacade Database { get; }
 
     Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
